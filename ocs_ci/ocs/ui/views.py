@@ -2042,8 +2042,8 @@ attach_storage = {
         By.XPATH,
     ),
     "annotation_alert_description": (
-        "//div[contains(@class, 'c-alert__description')]",
-        By.XPATH,
+        "[class*='c-alert__description']",
+        By.CSS_SELECTOR,
     ),
 }
 
